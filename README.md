@@ -23,7 +23,7 @@ pip install -r requirements.txt
 Place submissions in this structure:
 
 ```text
-stockquest_downloads/
+downloads/
   row_1/
     report.pdf
     turnitin.pdf
